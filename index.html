@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Premangshu Chatterjee - Coder, Problem Solver, B.Tech ECSC Student @ KIIT University, Bhubaneswar. Personal Portfolio Website." />
+  <meta name="keywords" content="Premangshu Chatterjee, Portfolio, KIIT University, C++, Data Structures, Competitive Programming, Codeforces, LeetCode, CodeChef" />
+  <title>Premangshu Chatterjee | Portfolio</title>
+  
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="assets/css/style.css?v=11" />
+  
+  <!-- Font Awesome Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  
+  <!-- DevIcon CDNs for Tech Stack Badges -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+</head>
+<body>
+
+  <!-- Background Overlay with Animated Glowing Blobs & Cyber Grid -->
+  <div class="bg-overlay">
+    <div class="hero-blob blob-1"></div>
+    <div class="hero-blob blob-2"></div>
+    <div class="hero-blob blob-3"></div>
+  </div>
+
+  <!-- Interactive Particles Canvas -->
+  <div id="particles-js"></div>
+
+  <!-- Header / Navigation Bar -->
+  <header>
+    <a href="#home" class="logo">
+      Premangshu<span>.</span>
+    </a>
+
+    <div id="menu-btn" class="fas fa-bars"></div>
+
+    <nav class="navbar">
+      <ul>
+        <li><a class="active" href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#coding">Coding</a></li>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#achievements">Achievements</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- 1. Home Section -->
+  <section class="hero" id="home">
+    <div class="hero-content">
+      <p class="subtitle">Hi I am</p>
+      <h1 class="name">Premangshu Chatterjee</h1>
+      <div class="role">
+        <span class="typing-text"></span>
+      </div>
+
+      <div class="hero-socials">
+        <a href="https://github.com/Premangshu2906" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/premangshuchatterjee/" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+      </div>
+
+      <div class="hero-actions">
+        <a href="assets/Premangshu_cv_aug.pdf" target="_blank" download="Premangshu_Chatterjee_Resume.pdf" class="btn btn-primary">
+          Download CV <i class="fas fa-download"></i>
+        </a>
+      </div>
+    </div>
+
+    <!-- Hero Right Circular Profile Backdrop -->
+    <div class="hero-image-wrapper">
+      <div class="hero-circle-bg">
+        <img src="assets/images/profile.png" alt="Premangshu Chatterjee" />
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. About Me Section -->
+  <section class="about" id="about">
+    <h2 class="heading"><i class="fas fa-user-alt"></i> About <span>Me</span></h2>
+
+    <div class="about-grid">
+      <div class="about-img-box">
+        <img src="assets/images/profile.png" alt="Premangshu Chatterjee" />
+      </div>
+
+      <div class="about-content">
+        <h3>I'm Premangshu Chatterjee</h3>
+        <span class="tag">Electronics & Computer Science @ KIIT</span>
+
+        <p>I like building things.</p>
+        <p>Whether it’s a piece of software, a solution to a difficult problem, or an idea that turns into something people actually use — I enjoy the process of taking something from “what if?” to “it works.”</p>
+        <p>I’m a Electronics and computer science student at KIIT, currently exploring the world of software development, problem solving. I spend a lot of my time learning, experimenting, breaking things, and figuring out how to build them better.</p>
+        <p>Outside of code, I’m a sports content creator. Creating content has taught me to think beyond the technical side — to communicate ideas, tell stories, understand people, and create something that connects.</p>
+        <p>I’m still at the beginning of my journey, but I’m in no rush to skip the process.</p>
+        <p style="font-weight: 700; color: #ff6b00; text-shadow: 0 0 12px rgba(255, 107, 0, 0.45); margin: 1rem 0;">Learn. Build. Break. Improve. Repeat.</p>
+        <p>That’s the journey I’m enjoying.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Skills & Coursework Section -->
+  <section class="skills" id="skills">
+    <h2 class="heading"><i class="fas fa-laptop-code"></i> Skills & <span>Abilities</span></h2>
+
+    <div class="skills-container" id="skillsContainer">
+      <!-- Skills groups rendered dynamically from assets/js/data.js -->
+    </div>
+  </section>
+
+  <!-- 4. Dedicated Coding Profiles Section -->
+  <section class="cp-section" id="coding">
+    <h2 class="heading"><i class="fas fa-code"></i> Coding <span>Profiles</span></h2>
+
+    <div class="cp-grid" id="cpContainer">
+      <!-- CP Cards rendered dynamically from assets/js/data.js -->
+    </div>
+  </section>
+
+  <!-- 5. Projects Showcase Section -->
+  <section class="projects" id="work">
+    <h2 class="heading"><i class="fas fa-code"></i> Projects <span>Made</span></h2>
+
+    <div class="project-filters">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="fullstack">Full Stack / AI</button>
+      <button class="filter-btn" data-filter="webapp">Web Apps / Games</button>
+      <button class="filter-btn" data-filter="automation">Automation</button>
+    </div>
+
+    <div class="projects-grid" id="projectsContainer">
+      <!-- Project cards rendered dynamically -->
+    </div>
+  </section>
+
+  <!-- Full Project Overview Modal Popup -->
+  <div id="projectModal" class="project-modal-container">
+    <div class="project-modal-box">
+      <!-- Dynamically filled by script.js -->
+    </div>
+  </div>
+
+  <!-- 6. Education Section -->
+  <section class="education" id="education">
+    <h1 class="heading"><i class="fas fa-graduation-cap"></i> My <span>Education</span></h1>
+
+    <div class="education-cards" id="educationContainer">
+      <!-- Education cards rendered dynamically -->
+    </div>
+  </section>
+
+  <!-- 7. Achievements & Leadership Section (Vertical Timeline) -->
+  <section class="experience" id="achievements">
+    <h2 class="heading"><i class="fas fa-trophy"></i> Achievements & <span>Leadership</span></h2>
+
+    <div class="timeline" id="achievementsTimeline">
+      <!-- Timeline cards rendered dynamically -->
+    </div>
+  </section>
+
+  <!-- 8. Dedicated Contact Channels Section -->
+  <section class="contact" id="contact">
+    <h2 class="heading"><i class="fas fa-headset"></i> Get in <span>Touch</span></h2>
+
+    <div class="contact-cards-grid">
+      <!-- LinkedIn Card -->
+      <div class="contact-card">
+        <div class="contact-card-icon">
+          <i class="fab fa-linkedin-in"></i>
+        </div>
+        <h3>LinkedIn</h3>
+        <p class="contact-card-detail">premangshuchatterjee</p>
+        <a href="https://www.linkedin.com/in/premangshuchatterjee/" target="_blank" class="btn btn-primary" style="margin-top: auto; width: 100%;">
+          Connect <i class="fas fa-external-link-alt"></i>
+        </a>
+      </div>
+
+      <!-- Email Card -->
+      <div class="contact-card">
+        <div class="contact-card-icon">
+          <i class="fas fa-envelope"></i>
+        </div>
+        <h3>Email</h3>
+        <p class="contact-card-detail">premangshuchatterjee966@gmail.com</p>
+        <a href="mailto:premangshuchatterjee966@gmail.com" class="btn btn-primary" style="margin-top: auto; width: 100%;">
+          Send Mail <i class="fas fa-paper-plane"></i>
+        </a>
+      </div>
+
+      <!-- Instagram Card -->
+      <div class="contact-card">
+        <div class="contact-card-icon">
+          <i class="fab fa-instagram"></i>
+        </div>
+        <h3>Instagram</h3>
+        <p class="contact-card-detail">@fam_jiko_yt</p>
+        <a href="https://instagram.com/fam_jiko_yt" target="_blank" class="btn btn-primary" style="margin-top: auto; width: 100%;">
+          Follow <i class="fab fa-instagram"></i>
+        </a>
+      </div>
+
+      <!-- Telegram Card with Modal Popup Trigger -->
+      <div class="contact-card">
+        <div class="contact-card-icon">
+          <i class="fab fa-telegram-plane"></i>
+        </div>
+        <h3>Telegram</h3>
+        <p class="contact-card-detail">@PREMANGSHU11</p>
+        <p class="tap-qr-hint"><i class="fas fa-qrcode"></i> Tap to get QR for contacting</p>
+        <button type="button" class="btn btn-primary" id="openTelegramQrBtn" style="margin-top: auto; width: 100%;">
+          Get QR Code <i class="fas fa-qrcode"></i>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Telegram QR Code Modal Popup -->
+  <div id="qrModal" class="qr-modal">
+    <div class="qr-modal-content">
+      <span class="qr-close">&times;</span>
+      <h3 style="margin-bottom: 0.2rem;">Telegram QR Code</h3>
+      <p class="cp-username">@PREMANGSHU11</p>
+      <div class="telegram-qr-box">
+        <img src="assets/images/telegram_qr.png" alt="Telegram QR Code @PREMANGSHU11" class="telegram-qr-img" />
+      </div>
+      <a href="https://t.me/PREMANGSHU11" target="_blank" class="btn btn-primary" style="width: 100%;">
+        Open Telegram <i class="fab fa-telegram-plane"></i>
+      </a>
+    </div>
+  </div>
+
+  <!-- Scroll Back to Top Button -->
+  <div id="scroll-top" aria-label="Scroll to top"><i class="fas fa-angle-up"></i></div>
+
+  <!-- Particles.js CDN & Enhanced Visual Config -->
+  <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+  <script>
+    particlesJS("particles-js", {
+      particles: {
+        number: { value: 65, density: { enable: true, value_area: 800 } },
+        color: { value: "#ff6b00" },
+        shape: { type: "circle" },
+        opacity: { value: 0.35, random: true },
+        size: { value: 3.5, random: true },
+        line_linked: { enable: true, distance: 140, color: "#ff6b00", opacity: 0.18, width: 1 },
+        move: { enable: true, speed: 1.8, direction: "none", random: true }
+      },
+      interactivity: {
+        detect_on: "canvas",
+        events: { onhover: { enable: true, mode: "grab" } },
+        modes: { grab: { distance: 160, line_linked: { opacity: 0.45 } } }
+      }
+    });
+  </script>
+
+  <!-- Portfolio Data & Logic with cache buster -->
+  <script src="assets/js/data.js?v=11"></script>
+  <script src="assets/js/script.js?v=11"></script>
+</body>
+</html>
